@@ -1,1 +1,0 @@
-This application was design with () by Blaise
